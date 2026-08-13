@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1006</width>
+    <height>708</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">border-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(214, 0, 10, 255), stop:1 rgba(255, 255, 255, 255));
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="3" column="1" colspan="3">
+     <widget class="QChartView" name="chart_view_temp">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(152, 106, 68);</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="1">
+     <widget class="QPushButton" name="btn_start">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #2ecc71;
+font: 700 italic 18pt &quot;Z003&quot;;
+color: black;
+font-weight: bold;
+border-radius: 5px;</string>
+      </property>
+      <property name="text">
+       <string>start</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="5">
+     <widget class="QPushButton" name="btn_stop">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: red;
+font: 800 italic 18pt &quot;Z003&quot;;
+color: rgb(74, 224, 56);
+background-color: rgb(237, 51, 59);
+font-weight: bold;
+border-radius: 5px;</string>
+      </property>
+      <property name="text">
+       <string>stop</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="6">
+     <widget class="QPushButton" name="loginbutton">
+      <property name="styleSheet">
+       <string notr="true">background-color: blue;
+font: 700 19pt &quot;Ubuntu Sans&quot;;
+color: white;
+font-weight: bold;
+border-radius: 5px;</string>
+      </property>
+      <property name="text">
+       <string>Login</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <layout class="QVBoxLayout" name="verticalLayout">
+      <item>
+       <widget class="QPushButton" name="btn_machine1">
+        <property name="styleSheet">
+         <string notr="true">font: 300 italic 11pt &quot;Ubuntu Sans&quot;;
+color: rgb(0, 0, 0);
+background-color: rgb(98, 160, 234);</string>
+        </property>
+        <property name="text">
+         <string>Machine 1</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_machine2">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(87, 227, 137);
+color: rgb(0, 0, 0);</string>
+        </property>
+        <property name="text">
+         <string>Machine 2</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_machine3">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(248, 228, 92);
+color: rgb(36, 31, 49);</string>
+        </property>
+        <property name="text">
+         <string>Machine3</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_machine4">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(255, 163, 72);
+color: rgb(134, 94, 60);</string>
+        </property>
+        <property name="text">
+         <string>Machine4</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_machine5">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(237, 51, 59);</string>
+        </property>
+        <property name="text">
+         <string>Machine5</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item row="3" column="4" colspan="3">
+     <widget class="QChartView" name="chart_view_battery_cpu">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(152, 106, 68);</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1" colspan="6">
+     <widget class="QTextBrowser" name="monitoring_box">
+      <property name="minimumSize">
+       <size>
+        <width>471</width>
+        <height>192</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(255, 163, 72);</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="5">
+     <widget class="QPushButton" name="btn_acknowledge">
+      <property name="styleSheet">
+       <string notr="true">font: 800 italic 16pt &quot;Ubuntu Sans&quot;;
+color: rgb(0, 0, 0);
+background-color: rgb(99, 69, 44);</string>
+      </property>
+      <property name="text">
+       <string>Acknowledge</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="3">
+     <widget class="QPushButton" name="btn_reset">
+      <property name="styleSheet">
+       <string notr="true">font: 800 italic 16pt &quot;Ubuntu Sans&quot;;
+color: rgb(0, 0, 0);
+background-color: rgb(229, 165, 10);</string>
+      </property>
+      <property name="text">
+       <string>Reset</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QPushButton" name="btn_clear">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(46, 194, 126);
+color: rgb(0, 0, 0);
+font: 800 italic 16pt &quot;Ubuntu Sans&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Clear</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>QChartView</class>
+   <extends>QGraphicsView</extends>
+   <header>qchartview.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

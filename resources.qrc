@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>beep.wav</file>
+        <file>background_factory_image.jpeg</file>
+    </qresource>
+</RCC>
